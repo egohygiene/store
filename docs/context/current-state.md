@@ -1,5 +1,14 @@
 # Current handoff
 
+## Mock cart assertion repair — 2026-12-06
+
+[The cart assertion checkpoint](2026-12-06-cart-assertion.md) records the actual
+main CI ambiguity and the focused cart-dialog assertion repair. The candidate
+pull request carries exact-head results from the unchanged public Quality and
+Chromium jobs. The website-owned storefront and real provider/checkout,
+publication and retirement acceptance remain separate. Review this repair
+before continuing #27's development-tool qualification.
+
 ## Dependency reference qualification — 2026-12-06
 
 [The dependency checkpoint](2026-12-06-dependencies.md) records the current-main

@@ -11,5 +11,7 @@ test("loads the mock storefront and navigates to a product", async ({ page }) =>
 
   await page.getByRole("button", { name: "add to cart" }).click();
   await expect(page.getByRole("dialog", { name: "cart" })).toBeVisible();
-  await expect(page.getByText("Black / Small")).toBeVisible();
+  await expect(
+    page.getByRole("dialog", { name: "cart" }).getByText("Black / Small", { exact: true }),
+  ).toBeVisible();
 });
