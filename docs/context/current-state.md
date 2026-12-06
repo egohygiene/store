@@ -1,5 +1,13 @@
 # Current handoff
 
+## Dependency reference qualification — 2026-12-06
+
+[The dependency checkpoint](2026-12-06-dependencies.md) records the current-main
+reconciliation and passing locked local checks for Store #26. The website-owned
+V1 storefront and separate retirement/provider/publication work stay as already
+accepted below. Store #27's development-tool majors are the next qualification
+step. This is source/build evidence, not a deployed storefront or checkout.
+
 ## Current: paired ownership accepted; stale status reconciled — 2026-11-09
 
 Live GitHub confirms website #76 and store #34 are merged. The
