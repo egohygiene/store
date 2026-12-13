@@ -48,12 +48,12 @@ free usage or choose the production host.
 
 ## Newly observed ownership conflict
 
-| Source | Observed direction |
-| --- | --- |
-| [Store main](https://github.com/egohygiene/store/tree/599c90ca6a454c0f2e9aa95eab5f8395016474c5) | React/Vite storefront, commerce port, mock/Fourthwall adapters, cart operations, and independent `/store/` deployment configuration |
-| [Website main](https://github.com/egohygiene/egohygiene.io/tree/db634b887ede348ce85d9c03af789467ab535dcf) | Website with implemented store feature, public catalog contracts, portable domain, and synthetic provider-preview boundary |
-| Store [ADR-003](../../DECISIONS.md#adr-003-deploy-independently-beneath-the-store-route) | Independent store deployment under `/store` |
-| Website [high-level ADR-004](https://github.com/egohygiene/egohygiene.io/blob/db634b887ede348ce85d9c03af789467ab535dcf/DECISIONS.md#adr-004-consolidate-the-store-v1-website-and-use-hosted-checkout) | Canonical store inside the website application |
+| Source                                                                                                                                                                                                | Observed direction                                                                                                                  |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| [Store main](https://github.com/egohygiene/store/tree/599c90ca6a454c0f2e9aa95eab5f8395016474c5)                                                                                                       | React/Vite storefront, commerce port, mock/Fourthwall adapters, cart operations, and independent `/store/` deployment configuration |
+| [Website main](https://github.com/egohygiene/egohygiene.io/tree/db634b887ede348ce85d9c03af789467ab535dcf)                                                                                             | Website with implemented store feature, public catalog contracts, portable domain, and synthetic provider-preview boundary          |
+| Store [ADR-003](../../DECISIONS.md#adr-003-deploy-independently-beneath-the-store-route)                                                                                                              | Independent store deployment under `/store`                                                                                         |
+| Website [high-level ADR-004](https://github.com/egohygiene/egohygiene.io/blob/db634b887ede348ce85d9c03af789467ab535dcf/DECISIONS.md#adr-004-consolidate-the-store-v1-website-and-use-hosted-checkout) | Canonical store inside the website application                                                                                      |
 
 Both stores are real implementations. Their relative completeness and verified
 behavior have not been resolved by this documentation task. Compare them before

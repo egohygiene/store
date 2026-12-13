@@ -63,4 +63,3 @@ http://localhost:5173/store/
 ```
 
 React Router derives its basename from Vite's configured base path.
-

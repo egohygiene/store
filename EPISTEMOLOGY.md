@@ -1,4 +1,5 @@
 ---
+
 schema: aether.architecture-document/v1
 id: store-epistemology
 title: Ego Hygiene Store Epistemology
@@ -6,20 +7,22 @@ kind: architecture-document
 version: 0.1.0
 status: provisional
 owners:
-  - egohygiene
-created: 2026-08-19
-updated: 2026-08-19
-governed_by:
-  - architecture-epistemology
-depends_on:
-  - store-purpose
-  - store-principles
-related:
-  - store-vision
-  - store-pillars
-  - store-manifesto
-  - store-ai-constitution
-supersedes: []
+
+- egohygiene
+  created: 2026-08-19
+  updated: 2026-08-19
+  governed_by:
+- architecture-epistemology
+  depends_on:
+- store-purpose
+- store-principles
+  related:
+- store-vision
+- store-pillars
+- store-manifesto
+- store-ai-constitution
+  supersedes: []
+
 ---
 
 # Ego Hygiene Store Epistemology
@@ -30,15 +33,15 @@ This document governs how Ego Hygiene Store classifies claims, evidence, provena
 
 ## Claim states
 
-| State | Meaning |
-| --- | --- |
-| Observed | Directly supported by repository or runtime evidence |
-| Decided | Accepted through the repository governance process |
-| Inferred | Reasoned from evidence but not directly observed |
-| Proposed | Recommended future direction not yet accepted |
-| Assumed | Necessary working premise awaiting evidence |
-| Unverified | Plausible claim that has not been checked |
-| Open question | A known gap requiring investigation or choice |
+| State         | Meaning                                              |
+| ------------- | ---------------------------------------------------- |
+| Observed      | Directly supported by repository or runtime evidence |
+| Decided       | Accepted through the repository governance process   |
+| Inferred      | Reasoned from evidence but not directly observed     |
+| Proposed      | Recommended future direction not yet accepted        |
+| Assumed       | Necessary working premise awaiting evidence          |
+| Unverified    | Plausible claim that has not been checked            |
+| Open question | A known gap requiring investigation or choice        |
 
 ## Evidence order
 

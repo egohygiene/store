@@ -1,4 +1,5 @@
 ---
+
 schema: aether.architecture-document/v1
 id: store-purpose
 title: Ego Hygiene Store Purpose
@@ -6,19 +7,21 @@ kind: architecture-document
 version: 0.1.0
 status: provisional
 owners:
-  - egohygiene
-created: 2026-08-19
-updated: 2026-08-19
-governed_by:
-  - architecture-purpose
-depends_on:
+
+- egohygiene
+  created: 2026-08-19
+  updated: 2026-08-19
+  governed_by:
+- architecture-purpose
+  depends_on:
   []
-related:
-  - store-vision
-  - store-principles
-  - store-pillars
-  - store-manifesto
-supersedes: []
+  related:
+- store-vision
+- store-principles
+- store-pillars
+- store-manifesto
+  supersedes: []
+
 ---
 
 # Ego Hygiene Store Purpose

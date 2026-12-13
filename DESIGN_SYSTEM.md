@@ -1,4 +1,5 @@
 ---
+
 schema: aether.architecture-document/v1
 id: store-design-system
 title: Ego Hygiene Store Design System
@@ -6,20 +7,22 @@ kind: architecture-document
 version: 0.1.0
 status: provisional
 owners:
-  - egohygiene
-created: 2026-08-19
-updated: 2026-08-19
-governed_by:
-  - architecture-design-system
-depends_on:
-  - store-personal-model
-  - store-design
-related:
-  - store-purpose
-  - store-vision
-  - store-principles
-  - store-pillars
-supersedes: []
+
+- egohygiene
+  created: 2026-08-19
+  updated: 2026-08-19
+  governed_by:
+- architecture-design-system
+  depends_on:
+- store-personal-model
+- store-design
+  related:
+- store-purpose
+- store-vision
+- store-principles
+- store-pillars
+  supersedes: []
+
 ---
 
 # Ego Hygiene Store Design System
@@ -30,16 +33,16 @@ This document defines reusable semantic language for Ego Hygiene Store's documen
 
 ## Semantic roles
 
-| Role | Meaning |
-| --- | --- |
-| Canvas | Primary quiet background or base surface |
-| Surface | Grouped content or bounded interaction area |
-| Primary | Main action or navigational emphasis |
-| Information | Neutral context or observation |
-| Success | Completed and verified state |
-| Caution | Review required; safe to pause |
-| Danger | Destructive, security, privacy, or irreversible risk |
-| Unknown | Missing, unavailable, partial, or unverified state |
+| Role        | Meaning                                              |
+| ----------- | ---------------------------------------------------- |
+| Canvas      | Primary quiet background or base surface             |
+| Surface     | Grouped content or bounded interaction area          |
+| Primary     | Main action or navigational emphasis                 |
+| Information | Neutral context or observation                       |
+| Success     | Completed and verified state                         |
+| Caution     | Review required; safe to pause                       |
+| Danger      | Destructive, security, privacy, or irreversible risk |
+| Unknown     | Missing, unavailable, partial, or unverified state   |
 
 ## Status vocabulary
 

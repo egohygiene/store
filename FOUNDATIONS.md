@@ -1,4 +1,5 @@
 ---
+
 schema: aether.architecture-document/v1
 id: store-foundations
 title: Ego Hygiene Store Foundations
@@ -6,21 +7,23 @@ kind: architecture-document
 version: 0.1.0
 status: provisional
 owners:
-  - egohygiene
-created: 2026-08-19
-updated: 2026-08-19
-governed_by:
-  - architecture-foundations
-depends_on:
-  - store-purpose
-  - store-principles
-  - store-epistemology
-related:
-  - store-vision
-  - store-pillars
-  - store-manifesto
-  - store-ai-constitution
-supersedes: []
+
+- egohygiene
+  created: 2026-08-19
+  updated: 2026-08-19
+  governed_by:
+- architecture-foundations
+  depends_on:
+- store-purpose
+- store-principles
+- store-epistemology
+  related:
+- store-vision
+- store-pillars
+- store-manifesto
+- store-ai-constitution
+  supersedes: []
+
 ---
 
 # Ego Hygiene Store Foundations

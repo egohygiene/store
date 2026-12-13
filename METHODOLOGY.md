@@ -1,4 +1,5 @@
 ---
+
 schema: aether.architecture-document/v1
 id: store-methodology
 title: Ego Hygiene Store Methodology
@@ -6,23 +7,25 @@ kind: architecture-document
 version: 0.1.0
 status: provisional
 owners:
-  - egohygiene
-created: 2026-08-19
-updated: 2026-08-19
-governed_by:
-  - architecture-methodology
-depends_on:
-  - store-principles
-  - store-epistemology
-  - store-ai-constitution
-  - store-foundations
-  - store-architecture
-related:
-  - store-purpose
-  - store-vision
-  - store-pillars
-  - store-manifesto
-supersedes: []
+
+- egohygiene
+  created: 2026-08-19
+  updated: 2026-08-19
+  governed_by:
+- architecture-methodology
+  depends_on:
+- store-principles
+- store-epistemology
+- store-ai-constitution
+- store-foundations
+- store-architecture
+  related:
+- store-purpose
+- store-vision
+- store-pillars
+- store-manifesto
+  supersedes: []
+
 ---
 
 # Ego Hygiene Store Methodology

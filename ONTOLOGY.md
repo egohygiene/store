@@ -1,4 +1,5 @@
 ---
+
 schema: aether.architecture-document/v1
 id: store-ontology
 title: Ego Hygiene Store Ontology
@@ -6,22 +7,24 @@ kind: architecture-document
 version: 0.1.0
 status: provisional
 owners:
-  - egohygiene
-created: 2026-08-19
-updated: 2026-08-19
-governed_by:
-  - architecture-ontology
-depends_on:
-  - store-purpose
-  - store-vision
-  - store-principles
-  - store-epistemology
-related:
-  - store-pillars
-  - store-manifesto
-  - store-ai-constitution
-  - store-personal-model
-supersedes: []
+
+- egohygiene
+  created: 2026-08-19
+  updated: 2026-08-19
+  governed_by:
+- architecture-ontology
+  depends_on:
+- store-purpose
+- store-vision
+- store-principles
+- store-epistemology
+  related:
+- store-pillars
+- store-manifesto
+- store-ai-constitution
+- store-personal-model
+  supersedes: []
+
 ---
 
 # Ego Hygiene Store Ontology
@@ -32,18 +35,18 @@ Ego Hygiene Store models the concepts needed for offer sustainable products and 
 
 ## Canonical concepts
 
-| Concept | Meaning |
-| --- | --- |
-| Product | A canonical concept in the Ego Hygiene Store domain whose exact fields belong to specifications or schemas, not this ontology. |
-| Collection | A canonical concept in the Ego Hygiene Store domain whose exact fields belong to specifications or schemas, not this ontology. |
-| Variant | A canonical concept in the Ego Hygiene Store domain whose exact fields belong to specifications or schemas, not this ontology. |
-| Cart | A canonical concept in the Ego Hygiene Store domain whose exact fields belong to specifications or schemas, not this ontology. |
-| Cart line | A canonical concept in the Ego Hygiene Store domain whose exact fields belong to specifications or schemas, not this ontology. |
-| Checkout | A canonical concept in the Ego Hygiene Store domain whose exact fields belong to specifications or schemas, not this ontology. |
+| Concept           | Meaning                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Product           | A canonical concept in the Ego Hygiene Store domain whose exact fields belong to specifications or schemas, not this ontology. |
+| Collection        | A canonical concept in the Ego Hygiene Store domain whose exact fields belong to specifications or schemas, not this ontology. |
+| Variant           | A canonical concept in the Ego Hygiene Store domain whose exact fields belong to specifications or schemas, not this ontology. |
+| Cart              | A canonical concept in the Ego Hygiene Store domain whose exact fields belong to specifications or schemas, not this ontology. |
+| Cart line         | A canonical concept in the Ego Hygiene Store domain whose exact fields belong to specifications or schemas, not this ontology. |
+| Checkout          | A canonical concept in the Ego Hygiene Store domain whose exact fields belong to specifications or schemas, not this ontology. |
 | Commerce provider | A canonical concept in the Ego Hygiene Store domain whose exact fields belong to specifications or schemas, not this ontology. |
-| Adapter | A canonical concept in the Ego Hygiene Store domain whose exact fields belong to specifications or schemas, not this ontology. |
-| Customer | A canonical concept in the Ego Hygiene Store domain whose exact fields belong to specifications or schemas, not this ontology. |
-| Fulfillment | A canonical concept in the Ego Hygiene Store domain whose exact fields belong to specifications or schemas, not this ontology. |
+| Adapter           | A canonical concept in the Ego Hygiene Store domain whose exact fields belong to specifications or schemas, not this ontology. |
+| Customer          | A canonical concept in the Ego Hygiene Store domain whose exact fields belong to specifications or schemas, not this ontology. |
+| Fulfillment       | A canonical concept in the Ego Hygiene Store domain whose exact fields belong to specifications or schemas, not this ontology. |
 
 ## Core relationships
 

@@ -1,4 +1,5 @@
 ---
+
 schema: aether.architecture-document/v1
 id: store-personal-model
 title: Ego Hygiene Store Personal Model
@@ -6,23 +7,25 @@ kind: architecture-document
 version: 0.1.0
 status: provisional
 owners:
-  - egohygiene
-created: 2026-08-19
-updated: 2026-08-19
-governed_by:
-  - architecture-personal-model
-depends_on:
-  - store-purpose
-  - store-vision
-  - store-principles
-  - store-epistemology
-  - store-ontology
-related:
-  - store-pillars
-  - store-manifesto
-  - store-ai-constitution
-  - store-foundations
-supersedes: []
+
+- egohygiene
+  created: 2026-08-19
+  updated: 2026-08-19
+  governed_by:
+- architecture-personal-model
+  depends_on:
+- store-purpose
+- store-vision
+- store-principles
+- store-epistemology
+- store-ontology
+  related:
+- store-pillars
+- store-manifesto
+- store-ai-constitution
+- store-foundations
+  supersedes: []
+
 ---
 
 # Ego Hygiene Store Personal Model

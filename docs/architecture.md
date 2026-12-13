@@ -78,4 +78,3 @@ qualification before reuse. These observations do not claim fresh test runs.
 
 A server-side proxy can be introduced later without changing page components:
 implement another `CommerceClient` adapter that calls `/api/storefront/*`.
-

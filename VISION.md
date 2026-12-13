@@ -1,4 +1,5 @@
 ---
+
 schema: aether.architecture-document/v1
 id: store-vision
 title: Ego Hygiene Store Vision
@@ -6,19 +7,21 @@ kind: architecture-document
 version: 0.1.0
 status: provisional
 owners:
-  - egohygiene
-created: 2026-08-19
-updated: 2026-08-19
-governed_by:
-  - architecture-vision
-depends_on:
-  - store-purpose
-related:
-  - store-principles
-  - store-pillars
-  - store-manifesto
-  - store-epistemology
-supersedes: []
+
+- egohygiene
+  created: 2026-08-19
+  updated: 2026-08-19
+  governed_by:
+- architecture-vision
+  depends_on:
+- store-purpose
+  related:
+- store-principles
+- store-pillars
+- store-manifesto
+- store-epistemology
+  supersedes: []
+
 ---
 
 # Ego Hygiene Store Vision
