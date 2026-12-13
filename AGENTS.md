@@ -61,4 +61,3 @@ modules.
 - Use long-form CLI flags in documentation and scripts.
 - Shell functions must have shdoc-compatible docstrings.
 - Prefer `printf` over `echo`.
-

@@ -5,13 +5,13 @@ sync. Website #75's acceptance audit found that the paired ownership PRs were
 merged while this repository still described the choice as proposed. This change
 records the existing accepted decision; it makes no new topology decision.
 
-| Source | Live evidence |
-| --- | --- |
-| Website ownership PR #76 | Merged; head `98cc8d8eee1e3446a0fe10bbffb1b7aaf6f7526c`, merge `08174a9ce39dfd3f2be806181b20153e94642e6a` |
-| Store ownership PR #34 | Merged; head `3c2a46ad74057b4ed4c7e9298bfc08193eff804f`, merge `13279f96491d3dad49d9d6ebf558404eccc8103f` |
-| Store main inspected | `5786fd40bfe40b0d338eb96087355b98f7e16d42` |
-| Accepted website decision | [ADR 0007](https://github.com/egohygiene/egohygiene.io/blob/08174a9ce39dfd3f2be806181b20153e94642e6a/docs/architecture/decisions/0007-canonical-storefront-owner.md) |
-| Original comparison and source dispositions | [Immutable website comparison](https://github.com/egohygiene/egohygiene.io/blob/08174a9ce39dfd3f2be806181b20153e94642e6a/docs/architecture/storefront-ownership.md) |
+| Source                                      | Live evidence                                                                                                                                                        |
+| ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Website ownership PR #76                    | Merged; head `98cc8d8eee1e3446a0fe10bbffb1b7aaf6f7526c`, merge `08174a9ce39dfd3f2be806181b20153e94642e6a`                                                            |
+| Store ownership PR #34                      | Merged; head `3c2a46ad74057b4ed4c7e9298bfc08193eff804f`, merge `13279f96491d3dad49d9d6ebf558404eccc8103f`                                                            |
+| Store main inspected                        | `5786fd40bfe40b0d338eb96087355b98f7e16d42`                                                                                                                           |
+| Accepted website decision                   | [ADR 0007](https://github.com/egohygiene/egohygiene.io/blob/08174a9ce39dfd3f2be806181b20153e94642e6a/docs/architecture/decisions/0007-canonical-storefront-owner.md) |
+| Original comparison and source dispositions | [Immutable website comparison](https://github.com/egohygiene/egohygiene.io/blob/08174a9ce39dfd3f2be806181b20153e94642e6a/docs/architecture/storefront-ownership.md)  |
 
 The website is the canonical customer-facing V1 storefront in one composed site
 build. This repository retains commerce reference code, provider research, tests,

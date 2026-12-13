@@ -1,4 +1,5 @@
 ---
+
 schema: aether.architecture-document/v1
 id: store-roadmap
 title: Ego Hygiene Store Roadmap
@@ -6,22 +7,24 @@ kind: architecture-document
 version: 0.1.1
 status: provisional
 owners:
-  - egohygiene
-created: 2026-08-19
-updated: 2026-10-17
-governed_by:
-  - architecture-roadmap
-depends_on:
-  - store-vision
-  - store-pillars
-  - store-architecture
-  - store-decisions
-related:
-  - store-purpose
-  - store-principles
-  - store-manifesto
-  - store-epistemology
-supersedes: []
+
+- egohygiene
+  created: 2026-08-19
+  updated: 2026-10-17
+  governed_by:
+- architecture-roadmap
+  depends_on:
+- store-vision
+- store-pillars
+- store-architecture
+- store-decisions
+  related:
+- store-purpose
+- store-principles
+- store-manifesto
+- store-epistemology
+  supersedes: []
+
 ---
 
 # Ego Hygiene Store Roadmap
@@ -272,4 +275,3 @@ Optional managed services, enterprise controls, marketplaces, and the conversati
 - **Decided for this draft:** The repository owns the bounded concern described here and participates through versioned contracts.
 - **Proposed:** Target systems and later roadmap phases remain proposals until accepted and implemented.
 - **Open question:** Which parts of this draft should become active in the first independently versioned release?
-

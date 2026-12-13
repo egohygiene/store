@@ -1,5 +1,13 @@
 # Current handoff
 
+## Development-tool update reconciled — 2026-12-13
+
+[The current dependency checkpoint](2026-12-13-development-tools.md) records
+Store #27 reconciled with main, the newer formatter, and passing local workspace,
+lint, type, unit and build checks. Chromium E2E could not launch because the exact
+Playwright browser is absent. Browser qualification and website-owned provider,
+publication and retirement acceptance remain open under the original owners.
+
 ## Mock cart assertion repair — 2026-12-06
 
 [The cart assertion checkpoint](2026-12-06-cart-assertion.md) records the actual
@@ -41,17 +49,17 @@ Five inline decision labels and current links are padded under [Hygiene #73](htt
 Snapshot: **2026-10-17 UTC**. Ownership comparison and review checkpoint;
 no deployment or source migration.
 
-| Record | State |
-| --- | --- |
-| Repository | `egohygiene/store` |
-| Source implementation inspected | `599c90ca6a454c0f2e9aa95eab5f8395016474c5` |
-| Planning PR | [Store #33](https://github.com/egohygiene/store/pull/33), merged at `bfda1a7c6b0ce09258522be8d8fe4bf9cba8b5a3` |
-| Paired planning PR | [Website #74](https://github.com/egohygiene/egohygiene.io/pull/74), merged at `ee59e2f83c59c084c23a5f8bcc3311c2dc830859` |
-| First authorized issue | [Website #75](https://github.com/egohygiene/egohygiene.io/issues/75) |
-| Ownership review PRs | [Store draft #34](https://github.com/egohygiene/store/pull/34) and [website draft #76](https://github.com/egohygiene/egohygiene.io/pull/76); both open/unmerged at this checkpoint |
-| Ownership review branch | `docs/storefront-ownership-75` in both repositories; refresh PR state before resuming |
-| Selected direction | Website app owns V1 storefront; one composed site build; this repository remains a preserved commerce reference |
-| Next decision | Review the paired ownership drafts, then continue the approved implementation queue |
+| Record                          | State                                                                                                                                                                              |
+| ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Repository                      | `egohygiene/store`                                                                                                                                                                 |
+| Source implementation inspected | `599c90ca6a454c0f2e9aa95eab5f8395016474c5`                                                                                                                                         |
+| Planning PR                     | [Store #33](https://github.com/egohygiene/store/pull/33), merged at `bfda1a7c6b0ce09258522be8d8fe4bf9cba8b5a3`                                                                     |
+| Paired planning PR              | [Website #74](https://github.com/egohygiene/egohygiene.io/pull/74), merged at `ee59e2f83c59c084c23a5f8bcc3311c2dc830859`                                                           |
+| First authorized issue          | [Website #75](https://github.com/egohygiene/egohygiene.io/issues/75)                                                                                                               |
+| Ownership review PRs            | [Store draft #34](https://github.com/egohygiene/store/pull/34) and [website draft #76](https://github.com/egohygiene/egohygiene.io/pull/76); both open/unmerged at this checkpoint |
+| Ownership review branch         | `docs/storefront-ownership-75` in both repositories; refresh PR state before resuming                                                                                              |
+| Selected direction              | Website app owns V1 storefront; one composed site build; this repository remains a preserved commerce reference                                                                    |
+| Next decision                   | Review the paired ownership drafts, then continue the approved implementation queue                                                                                                |
 
 Start with the [latest dated receipt](2026-10-17-storefront-ownership.md),
 [canonical comparison](https://github.com/egohygiene/egohygiene.io/blob/docs/storefront-ownership-75/docs/architecture/storefront-ownership.md),

@@ -1,4 +1,5 @@
 ---
+
 schema: aether.architecture-document/v1
 id: store-system
 title: Ego Hygiene Store System
@@ -6,20 +7,22 @@ kind: architecture-document
 version: 0.1.0
 status: provisional
 owners:
-  - egohygiene
-created: 2026-08-19
-updated: 2026-08-19
-governed_by:
-  - architecture-system
-depends_on:
-  - store-foundations
-  - store-ontology
-related:
-  - store-purpose
-  - store-vision
-  - store-principles
-  - store-pillars
-supersedes: []
+
+- egohygiene
+  created: 2026-08-19
+  updated: 2026-08-19
+  governed_by:
+- architecture-system
+  depends_on:
+- store-foundations
+- store-ontology
+  related:
+- store-purpose
+- store-vision
+- store-principles
+- store-pillars
+  supersedes: []
+
 ---
 
 # Ego Hygiene Store System
@@ -30,16 +33,16 @@ This document identifies Ego Hygiene Store's logical systems and responsibilitie
 
 ## System inventory
 
-| System | State | Responsibility |
-| --- | --- | --- |
-| Storefront application | Target | Owns its bounded portion of a provider-neutral React and Vite storefront for the egohygiene.io store experience; exposes explicit inputs, outputs, failure states, and evidence. |
-| Commerce port | Target | Owns its bounded portion of a provider-neutral React and Vite storefront for the egohygiene.io store experience; exposes explicit inputs, outputs, failure states, and evidence. |
-| Mock adapter | Target | Owns its bounded portion of a provider-neutral React and Vite storefront for the egohygiene.io store experience; exposes explicit inputs, outputs, failure states, and evidence. |
-| Fourthwall adapter | Target | Owns its bounded portion of a provider-neutral React and Vite storefront for the egohygiene.io store experience; exposes explicit inputs, outputs, failure states, and evidence. |
-| Cart state | Target | Owns its bounded portion of a provider-neutral React and Vite storefront for the egohygiene.io store experience; exposes explicit inputs, outputs, failure states, and evidence. |
+| System                  | State  | Responsibility                                                                                                                                                                   |
+| ----------------------- | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Storefront application  | Target | Owns its bounded portion of a provider-neutral React and Vite storefront for the egohygiene.io store experience; exposes explicit inputs, outputs, failure states, and evidence. |
+| Commerce port           | Target | Owns its bounded portion of a provider-neutral React and Vite storefront for the egohygiene.io store experience; exposes explicit inputs, outputs, failure states, and evidence. |
+| Mock adapter            | Target | Owns its bounded portion of a provider-neutral React and Vite storefront for the egohygiene.io store experience; exposes explicit inputs, outputs, failure states, and evidence. |
+| Fourthwall adapter      | Target | Owns its bounded portion of a provider-neutral React and Vite storefront for the egohygiene.io store experience; exposes explicit inputs, outputs, failure states, and evidence. |
+| Cart state              | Target | Owns its bounded portion of a provider-neutral React and Vite storefront for the egohygiene.io store experience; exposes explicit inputs, outputs, failure states, and evidence. |
 | Hosted checkout handoff | Target | Owns its bounded portion of a provider-neutral React and Vite storefront for the egohygiene.io store experience; exposes explicit inputs, outputs, failure states, and evidence. |
-| Routing and deployment | Target | Owns its bounded portion of a provider-neutral React and Vite storefront for the egohygiene.io store experience; exposes explicit inputs, outputs, failure states, and evidence. |
-| Test harness | Target | Owns its bounded portion of a provider-neutral React and Vite storefront for the egohygiene.io store experience; exposes explicit inputs, outputs, failure states, and evidence. |
+| Routing and deployment  | Target | Owns its bounded portion of a provider-neutral React and Vite storefront for the egohygiene.io store experience; exposes explicit inputs, outputs, failure states, and evidence. |
+| Test harness            | Target | Owns its bounded portion of a provider-neutral React and Vite storefront for the egohygiene.io store experience; exposes explicit inputs, outputs, failure states, and evidence. |
 
 ## External systems
 

@@ -1,4 +1,5 @@
 ---
+
 schema: aether.architecture-document/v1
 id: store-meta
 title: Ego Hygiene Store Meta
@@ -6,20 +7,22 @@ kind: architecture-document
 version: 0.1.2
 status: provisional
 owners:
-  - egohygiene
-created: 2026-08-19
-updated: 2026-10-17
-governed_by:
-  - architecture-meta
-depends_on:
-  - store-epistemology
-  - store-ai-constitution
-related:
-  - store-purpose
-  - store-vision
-  - store-principles
-  - store-pillars
-supersedes: []
+
+- egohygiene
+  created: 2026-08-19
+  updated: 2026-10-17
+  governed_by:
+- architecture-meta
+  depends_on:
+- store-epistemology
+- store-ai-constitution
+  related:
+- store-purpose
+- store-vision
+- store-principles
+- store-pillars
+  supersedes: []
+
 ---
 
 # Ego Hygiene Store Meta Architecture
@@ -42,26 +45,26 @@ older architecture documents describe this preserved reference implementation.
 Their provisional deployment claims do not override the ownership review or
 provide production evidence.
 
-| Artifact | Path | Category | Status | Governing specification | Upstream dependencies |
-| --- | --- | --- | --- | --- | --- |
-| store-purpose | [PURPOSE.md](PURPOSE.md) | Identity | provisional | architecture-purpose | — |
-| store-vision | [VISION.md](VISION.md) | Identity | provisional | architecture-vision | store-purpose |
-| store-principles | [PRINCIPLES.md](PRINCIPLES.md) | Identity | provisional | architecture-principles | store-purpose, store-vision |
-| store-pillars | [PILLARS.md](PILLARS.md) | Identity | provisional | architecture-pillars | store-purpose, store-vision, store-principles |
-| store-manifesto | [MANIFESTO.md](MANIFESTO.md) | Identity | provisional | architecture-manifesto | store-purpose, store-vision, store-principles, store-pillars |
-| store-epistemology | [EPISTEMOLOGY.md](EPISTEMOLOGY.md) | Meta | provisional | architecture-epistemology | store-purpose, store-principles |
-| store-ai-constitution | [AI_CONSTITUTION.md](AI_CONSTITUTION.md) | Meta | provisional | architecture-ai-constitution | store-purpose, store-vision, store-principles, store-epistemology |
-| store-ontology | [ONTOLOGY.md](ONTOLOGY.md) | Domain | provisional | architecture-ontology | store-purpose, store-vision, store-principles, store-epistemology |
-| store-personal-model | [PERSONAL_MODEL.md](PERSONAL_MODEL.md) | Domain | provisional | architecture-personal-model | store-purpose, store-vision, store-principles, store-epistemology, store-ontology |
-| store-foundations | [FOUNDATIONS.md](FOUNDATIONS.md) | Foundation | provisional | architecture-foundations | store-purpose, store-principles, store-epistemology |
-| store-system | [SYSTEM.md](SYSTEM.md) | Foundation | provisional | architecture-system | store-foundations, store-ontology |
-| store-architecture | [ARCHITECTURE.md](ARCHITECTURE.md) | Foundation | provisional | architecture-architecture | store-foundations, store-system |
-| store-methodology | [METHODOLOGY.md](METHODOLOGY.md) | Foundation | provisional | architecture-methodology | store-principles, store-epistemology, store-ai-constitution, store-foundations, store-architecture |
-| store-design | [DESIGN.md](DESIGN.md) | Experience | provisional | architecture-design | store-purpose, store-vision, store-principles, store-personal-model |
-| store-design-system | [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) | Experience | provisional | architecture-design-system | store-personal-model, store-design |
-| store-decisions | [DECISIONS.md](DECISIONS.md) | Governance | provisional | architecture-decisions | store-principles, store-epistemology, store-foundations, store-system, store-architecture |
-| store-roadmap | [ROADMAP.md](ROADMAP.md) | Foundation | provisional | architecture-roadmap | store-vision, store-pillars, store-architecture, store-decisions |
-| store-meta | [META.md](META.md) | Meta | provisional | architecture-meta | store-epistemology, store-ai-constitution |
+| Artifact              | Path                                     | Category   | Status      | Governing specification      | Upstream dependencies                                                                              |
+| --------------------- | ---------------------------------------- | ---------- | ----------- | ---------------------------- | -------------------------------------------------------------------------------------------------- |
+| store-purpose         | [PURPOSE.md](PURPOSE.md)                 | Identity   | provisional | architecture-purpose         | —                                                                                                  |
+| store-vision          | [VISION.md](VISION.md)                   | Identity   | provisional | architecture-vision          | store-purpose                                                                                      |
+| store-principles      | [PRINCIPLES.md](PRINCIPLES.md)           | Identity   | provisional | architecture-principles      | store-purpose, store-vision                                                                        |
+| store-pillars         | [PILLARS.md](PILLARS.md)                 | Identity   | provisional | architecture-pillars         | store-purpose, store-vision, store-principles                                                      |
+| store-manifesto       | [MANIFESTO.md](MANIFESTO.md)             | Identity   | provisional | architecture-manifesto       | store-purpose, store-vision, store-principles, store-pillars                                       |
+| store-epistemology    | [EPISTEMOLOGY.md](EPISTEMOLOGY.md)       | Meta       | provisional | architecture-epistemology    | store-purpose, store-principles                                                                    |
+| store-ai-constitution | [AI_CONSTITUTION.md](AI_CONSTITUTION.md) | Meta       | provisional | architecture-ai-constitution | store-purpose, store-vision, store-principles, store-epistemology                                  |
+| store-ontology        | [ONTOLOGY.md](ONTOLOGY.md)               | Domain     | provisional | architecture-ontology        | store-purpose, store-vision, store-principles, store-epistemology                                  |
+| store-personal-model  | [PERSONAL_MODEL.md](PERSONAL_MODEL.md)   | Domain     | provisional | architecture-personal-model  | store-purpose, store-vision, store-principles, store-epistemology, store-ontology                  |
+| store-foundations     | [FOUNDATIONS.md](FOUNDATIONS.md)         | Foundation | provisional | architecture-foundations     | store-purpose, store-principles, store-epistemology                                                |
+| store-system          | [SYSTEM.md](SYSTEM.md)                   | Foundation | provisional | architecture-system          | store-foundations, store-ontology                                                                  |
+| store-architecture    | [ARCHITECTURE.md](ARCHITECTURE.md)       | Foundation | provisional | architecture-architecture    | store-foundations, store-system                                                                    |
+| store-methodology     | [METHODOLOGY.md](METHODOLOGY.md)         | Foundation | provisional | architecture-methodology     | store-principles, store-epistemology, store-ai-constitution, store-foundations, store-architecture |
+| store-design          | [DESIGN.md](DESIGN.md)                   | Experience | provisional | architecture-design          | store-purpose, store-vision, store-principles, store-personal-model                                |
+| store-design-system   | [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md)     | Experience | provisional | architecture-design-system   | store-personal-model, store-design                                                                 |
+| store-decisions       | [DECISIONS.md](DECISIONS.md)             | Governance | provisional | architecture-decisions       | store-principles, store-epistemology, store-foundations, store-system, store-architecture          |
+| store-roadmap         | [ROADMAP.md](ROADMAP.md)                 | Foundation | provisional | architecture-roadmap         | store-vision, store-pillars, store-architecture, store-decisions                                   |
+| store-meta            | [META.md](META.md)                       | Meta       | provisional | architecture-meta            | store-epistemology, store-ai-constitution                                                          |
 
 ## Relationship graph
 
@@ -123,4 +126,3 @@ A material upstream change triggers review of every downstream node. Implementat
 - **Decided for this draft:** The repository owns the bounded concern described here and participates through versioned contracts.
 - **Proposed:** Target systems and later roadmap phases remain proposals until accepted and implemented.
 - **Open question:** Which parts of this draft should become active in the first independently versioned release?
-

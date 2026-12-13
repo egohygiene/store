@@ -1,4 +1,5 @@
 ---
+
 schema: aether.architecture-document/v1
 id: store-ai-constitution
 title: Ego Hygiene Store Ai Constitution
@@ -6,22 +7,24 @@ kind: architecture-document
 version: 0.1.0
 status: provisional
 owners:
-  - egohygiene
-created: 2026-08-19
-updated: 2026-08-19
-governed_by:
-  - architecture-ai-constitution
-depends_on:
-  - store-purpose
-  - store-vision
-  - store-principles
-  - store-epistemology
-related:
-  - store-pillars
-  - store-manifesto
-  - store-ontology
-  - store-personal-model
-supersedes: []
+
+- egohygiene
+  created: 2026-08-19
+  updated: 2026-08-19
+  governed_by:
+- architecture-ai-constitution
+  depends_on:
+- store-purpose
+- store-vision
+- store-principles
+- store-epistemology
+  related:
+- store-pillars
+- store-manifesto
+- store-ontology
+- store-personal-model
+  supersedes: []
+
 ---
 
 # Ego Hygiene Store AI Constitution
@@ -44,13 +47,13 @@ Humans retain override authority and responsibility for consequential decisions.
 
 ## Action classes
 
-| Class | Examples | Default authority |
-| --- | --- | --- |
-| Read-only | Inspect repository evidence | Allowed within task scope |
-| Drafting | Produce documents, plans, or uncommitted changes | Allowed and labeled draft |
-| Reversible modification | Change a branch or isolated workspace | Requires granted modification scope |
-| External communication | Publish, comment, notify, or open changes | Requires explicit publication authority |
-| High impact | Production, financial, legal, destructive, secret-bearing | Requires explicit approval and safeguards |
+| Class                   | Examples                                                  | Default authority                         |
+| ----------------------- | --------------------------------------------------------- | ----------------------------------------- |
+| Read-only               | Inspect repository evidence                               | Allowed within task scope                 |
+| Drafting                | Produce documents, plans, or uncommitted changes          | Allowed and labeled draft                 |
+| Reversible modification | Change a branch or isolated workspace                     | Requires granted modification scope       |
+| External communication  | Publish, comment, notify, or open changes                 | Requires explicit publication authority   |
+| High impact             | Production, financial, legal, destructive, secret-bearing | Requires explicit approval and safeguards |
 
 ## Escalation
 

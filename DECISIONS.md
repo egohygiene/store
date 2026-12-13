@@ -1,4 +1,5 @@
 ---
+
 schema: aether.architecture-document/v1
 id: store-decisions
 title: Ego Hygiene Store Decisions
@@ -6,23 +7,25 @@ kind: architecture-document
 version: 0.3.0
 status: provisional
 owners:
-  - egohygiene
-created: 2026-08-19
-updated: 2026-10-17
-governed_by:
-  - architecture-decisions
-depends_on:
-  - store-principles
-  - store-epistemology
-  - store-foundations
-  - store-system
-  - store-architecture
-related:
-  - store-purpose
-  - store-vision
-  - store-pillars
-  - store-manifesto
-supersedes: []
+
+- egohygiene
+  created: 2026-08-19
+  updated: 2026-10-17
+  governed_by:
+- architecture-decisions
+  depends_on:
+- store-principles
+- store-epistemology
+- store-foundations
+- store-system
+- store-architecture
+  related:
+- store-purpose
+- store-vision
+- store-pillars
+- store-manifesto
+  supersedes: []
+
 ---
 
 # Ego Hygiene Store Decisions
@@ -180,10 +183,10 @@ historical conflict record, not the current work queue.
 
 The maintainer selected four-digit numbering in [Hygiene #73](https://github.com/egohygiene/hygiene/issues/73). This padding-only migration changes current labels and anchors; logical numbers, decision content, dates and disposition remain unchanged. Git retains prior versions. New canonical records use `ADR-NNNN` under Hygiene policy v1.2.0.
 
-| Previous ID | Current ID | Record |
-| --- | --- | --- |
-| `ADR-001` | `ADR-0001` | [DECISIONS.md](DECISIONS.md#adr-0001-normalize-providers-behind-a-commerce-port) |
-| `ADR-002` | `ADR-0002` | [DECISIONS.md](DECISIONS.md#adr-0002-use-hosted-checkout) |
-| `ADR-003` | `ADR-0003` | [DECISIONS.md](DECISIONS.md#adr-0003-deploy-independently-beneath-the-store-route) |
-| `ADR-004` | `ADR-0004` | [DECISIONS.md](DECISIONS.md#adr-0004-preserve-the-community-store-direction-and-reconcile-deployment-ownership) |
-| `ADR-005` | `ADR-0005` | [DECISIONS.md](DECISIONS.md#adr-0005-select-the-website-as-the-v1-storefront-owner) |
+| Previous ID | Current ID | Record                                                                                                          |
+| ----------- | ---------- | --------------------------------------------------------------------------------------------------------------- |
+| `ADR-001`   | `ADR-0001` | [DECISIONS.md](DECISIONS.md#adr-0001-normalize-providers-behind-a-commerce-port)                                |
+| `ADR-002`   | `ADR-0002` | [DECISIONS.md](DECISIONS.md#adr-0002-use-hosted-checkout)                                                       |
+| `ADR-003`   | `ADR-0003` | [DECISIONS.md](DECISIONS.md#adr-0003-deploy-independently-beneath-the-store-route)                              |
+| `ADR-004`   | `ADR-0004` | [DECISIONS.md](DECISIONS.md#adr-0004-preserve-the-community-store-direction-and-reconcile-deployment-ownership) |
+| `ADR-005`   | `ADR-0005` | [DECISIONS.md](DECISIONS.md#adr-0005-select-the-website-as-the-v1-storefront-owner)                             |
