@@ -38,12 +38,10 @@ and its dated discussion checkpoint. These records link source revisions,
 conversation decisions, and remaining questions; they supplement this
 architecture graph rather than replace its durable decisions.
 
-The latest [ownership checkpoint](docs/context/2026-10-17-storefront-ownership.md)
-records the merged planning PRs and issue #75 comparison. [ADR-0005](DECISIONS.md#adr-0005-select-the-website-as-the-v1-storefront-owner)
-selects the website as canonical V1 owner in paired drafts awaiting review;
-older architecture documents describe this preserved reference implementation.
-Their provisional deployment claims do not override the ownership review or
-provide production evidence.
+The [merged ownership decision](docs/context/2026-11-09-ownership-acceptance.md)
+and [ADR-0005](DECISIONS.md#adr-0005-select-the-website-as-the-v1-storefront-owner)
+assign all public shop work to the website. See the [retirement handoff](docs/context/2026-12-29-retirement.md).
+Older architecture documents describe this preserved reference implementation.
 
 | Artifact              | Path                                     | Category   | Status      | Governing specification      | Upstream dependencies                                                                              |
 | --------------------- | ---------------------------------------- | ---------- | ----------- | ---------------------------- | -------------------------------------------------------------------------------------------------- |

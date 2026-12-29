@@ -1,4 +1,8 @@
-# Roadmap
+# Historical roadmap
+
+The checklist below records the original reference app. Use the
+[website roadmap](https://github.com/egohygiene/egohygiene.io/issues/84) for all
+new work. Do not connect accounts or deploy this app.
 
 ## Bootstrap
 

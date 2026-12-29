@@ -2,10 +2,9 @@
 
 Read the [current handoff](context/current-state.md) and
 [ADR-0005](../DECISIONS.md#adr-0005-select-the-website-as-the-v1-storefront-owner)
-before architecture changes. The issue #75 comparison selects the website as
-the canonical V1 app and one composed build in paired drafts for review. The
-boundaries below describe this preserved reference implementation, not an
-accepted second production deployment.
+for the accepted single website build. The boundaries below describe this
+preserved reference. [Website #100](https://github.com/egohygiene/egohygiene.io/issues/100)
+tracks retirement and reuse conditions.
 
 ## System boundary
 

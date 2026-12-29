@@ -29,20 +29,17 @@ owners:
 
 # Ego Hygiene Store Roadmap
 
-## 2026-10-17 ownership checkpoint
+## Historical plan · retired from scheduling on 2026-12-29
 
-Read the [current handoff](docs/context/current-state.md) and the coordinated
-[milestone/parent-issue/sub-issue proposal](https://github.com/egohygiene/egohygiene.io/blob/ee59e2f83c59c084c23a5f8bcc3311c2dc830859/docs/roadmaps/store-launch.md)
-before using the historical execution snapshot below. The planning PRs merged,
-and the user authorized the first bounded issue,
-[website #75](https://github.com/egohygiene/egohygiene.io/issues/75). Its paired
-drafts select the website as V1 storefront owner and preserve this repository as
-a commerce reference. The wider issue hierarchy remains a proposal; do not
-duplicate existing issues or move their ownership implicitly. Store #32 retains
-cart/handoff qualification evidence, and website #29 retains CI/hosting work.
-Review the [ownership receipt](docs/context/2026-10-17-storefront-ownership.md)
-before the next implementation step. Historical roadmap gates below are not
-marked complete by a documentation comparison.
+Use the [website roadmap](https://github.com/egohygiene/egohygiene.io/issues/84)
+for new work. [Website #100](https://github.com/egohygiene/egohygiene.io/issues/100)
+owns preservation. Its [issue map](https://github.com/egohygiene/egohygiene.io/blob/main/docs/migration/store-retirement/backlog.md)
+keeps the research, designs and acceptance criteria individually addressable.
+
+The snapshot and longer-term ideas below describe the former standalone app.
+Do not generate issues, schedule releases or configure hosting from them.
+[PR #37](https://github.com/egohygiene/store/pull/37) repaired the mock locator.
+Website work still needs its own checkout, host and product evidence.
 
 <!-- BEGIN ROADMAP EXECUTION SNAPSHOT -->
 <!-- roadmap-manifest
