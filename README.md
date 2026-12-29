@@ -1,13 +1,17 @@
-# Ego Hygiene Store
+# Ego Hygiene Store · historical reference
 
-A preserved React + Vite commerce reference for Ego Hygiene, with mock and
-Fourthwall adapters, cart operations, and hosted-checkout handoff code.
+**Looking for the shop?** Go to [egohygiene/egohygiene.io](https://github.com/egohygiene/egohygiene.io).
+That repository owns the landing page, the shared shop at `/store`, the Incompris
+collection and artist pages. [File new issues there](https://github.com/egohygiene/egohygiene.io/issues/new/choose)
+or follow [the launch plan](https://github.com/egohygiene/egohygiene.io/issues/31).
 
-[Website issue #75](https://github.com/egohygiene/egohygiene.io/issues/75) selects
-the existing website app as the canonical V1 storefront, with one composed
-build, in paired draft PRs for review. This repository remains available for
-selective reuse and provider research; it is not archived or replaced by a third
-implementation. See [ADR-0005](DECISIONS.md#adr-0005-select-the-website-as-the-v1-storefront-owner).
+This repository preserves the earlier React and Vite app, mock and Fourthwall
+adapters, cart examples, research and MIT license. Treat it as read-only.
+[Website #100](https://github.com/egohygiene/egohygiene.io/issues/100) tracks the
+[handoff of all 16 issues](https://github.com/egohygiene/egohygiene.io/blob/main/docs/migration/store-retirement/backlog.md)
+and GitHub archive status. See [ADR-0005](DECISIONS.md#adr-0005-select-the-website-as-the-v1-storefront-owner).
+
+## Inspecting the reference locally
 
 The repository boots in **mock commerce mode**, so it runs immediately without
 credentials. Fourthwall mode additionally requires a Storefront token and
@@ -54,7 +58,7 @@ Open:
 http://localhost:5173/store/
 ```
 
-## Connect Fourthwall
+## Historical Fourthwall setup
 
 Edit `.env.local`:
 
@@ -82,23 +86,16 @@ pnpm test:e2e
 pnpm check
 ```
 
-## Deployment model
+## Deployment belongs to the website
 
-This reference application still builds with `/store/` as its public base path.
-Its existing Vercel configuration is retained historical implementation. The
-selected V1 direction gives the website one composed build for `/`, `/store`,
-and its other public routes. Do not connect this repository to a competing
-deployment destination. Ownership remains under review in the paired draft PRs;
-no hosting configuration changes are included.
+The accepted [website decision](https://github.com/egohygiene/egohygiene.io/issues/75)
+uses one build for the home page, shop and artist routes. The Vercel configuration,
+`/store/` base and [old proxy example](docs/domain-routing.md) are retained for
+historical inspection. Do not deploy this app or connect a second shop.
+[Website #89](https://github.com/egohygiene/egohygiene.io/issues/89) owns the host,
+DNS, deep link and rollback checks.
 
-The October 16 direction prefers Netlify development previews triggered by
-merges into `development`, using a reusable GitHub Actions workflow. Production
-hosting remains undecided between Cloudflare and Google. This documentation
-does not configure or activate that pipeline.
-
-See [`docs/domain-routing.md`](docs/domain-routing.md).
-
-## Current scope
+## Preserved scope
 
 Included:
 

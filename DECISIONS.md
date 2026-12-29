@@ -42,9 +42,9 @@ Do not rewrite historical context to fit current understanding. Amend a record f
 
 - ADR-0001: Normalize providers behind a commerce port
 - ADR-0002: Use hosted checkout
-- ADR-0003: Deploy independently beneath the /store route
+- ADR-0003: Deploy independently beneath the /store route (superseded for V1 by ADR-0005)
 - ADR-0004: Preserve the community-store direction and reconcile deployment ownership
-- ADR-0005: Select the website as the V1 storefront owner (proposed for review)
+- ADR-0005: Select the website as the V1 storefront owner (accepted)
 
 ## ADR-0001: Normalize providers behind a commerce port
 

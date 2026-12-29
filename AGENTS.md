@@ -2,6 +2,11 @@
 
 ## Mission
 
+Treat this repository as a historical reference. Route new shop issues, code
+and deployment work to [the website](https://github.com/egohygiene/egohygiene.io).
+Use [the handoff](docs/context/2026-12-29-retirement.md) for recovery and
+[website #100](https://github.com/egohygiene/egohygiene.io/issues/100) for archive status.
+
 Preserve the provider-neutral commerce reference and its evidence while the
 website owns the accepted V1 customer-facing storefront.
 

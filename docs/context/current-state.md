@@ -1,5 +1,12 @@
 # Current handoff
 
+## Historical reference · 2026-12-29
+
+[The handoff](2026-12-29-retirement.md) sends new shop work to the website.
+Follow [website #100](https://github.com/egohygiene/egohygiene.io/issues/100)
+for the backup, issue dispositions and GitHub archive status. Earlier queues
+and instructions to deploy or develop this app are historical.
+
 ## Development-tool update reconciled — 2026-12-13
 
 [The current dependency checkpoint](2026-12-13-development-tools.md) records
